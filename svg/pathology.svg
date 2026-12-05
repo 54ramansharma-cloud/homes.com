@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pathBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041f17"/>
+      <stop offset="60%" stop-color="#08382b"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#pathBg)"/>
+
+  <!-- Clinical Laboratory Equipment & Automated Analyzer -->
+  <g transform="translate(400, 230)">
+    <!-- Benchtop Analyzer Body -->
+    <rect x="-180" y="-80" width="360" height="230" rx="14" fill="#f8fafc" stroke="#10b981" stroke-width="4"/>
+    <!-- Top Display & Status Indicator -->
+    <rect x="-150" y="-60" width="160" height="70" rx="8" fill="#0f172a"/>
+    <text x="-70" y="-30" font-family="sans-serif" font-size="11" font-weight="bold" fill="#34d399">NABL CERTIFIED</text>
+    <text x="-70" y="-12" font-family="sans-serif" font-size="10" fill="#ffffff">CBC &bull; LFT &bull; KFT</text>
+
+    <!-- Test Tube Carousel / Rack -->
+    <rect x="40" y="-50" width="115" height="180" rx="10" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+    <!-- Test Tubes -->
+    <g transform="translate(60, -35)">
+      <!-- Tube 1 (Lavender EDTA) -->
+      <rect x="0" y="0" width="14" height="70" rx="7" fill="rgba(255,255,255,0.7)" stroke="#64748b" stroke-width="1.5"/>
+      <rect x="0" y="30" width="14" height="40" rx="7" fill="#dc2626"/>
+      <rect x="-2" y="-5" width="18" height="10" rx="3" fill="#a855f7"/> <!-- Purple cap -->
+
+      <!-- Tube 2 (Gold SST) -->
+      <rect x="25" y="0" width="14" height="70" rx="7" fill="rgba(255,255,255,0.7)" stroke="#64748b" stroke-width="1.5"/>
+      <rect x="25" y="25" width="14" height="45" rx="7" fill="#b91c1c"/>
+      <rect x="23" y="-5" width="18" height="10" rx="3" fill="#eab308"/> <!-- Yellow cap -->
+
+      <!-- Tube 3 (Blue Citrate) -->
+      <rect x="50" y="0" width="14" height="70" rx="7" fill="rgba(255,255,255,0.7)" stroke="#64748b" stroke-width="1.5"/>
+      <rect x="50" y="35" width="14" height="35" rx="7" fill="#991b1b"/>
+      <rect x="48" y="-5" width="18" height="10" rx="3" fill="#3b82f6"/> <!-- Blue cap -->
+    </g>
+
+    <!-- Barcode Scanner laser beam -->
+    <line x1="50" y1="55" x2="125" y2="55" stroke="#ef4444" stroke-width="2" stroke-dasharray="4,2"/>
+  </g>
+
+  <!-- Tag -->
+  <rect x="35" y="35" width="225" height="38" rx="19" fill="rgba(5, 150, 105, 0.4)" stroke="#34d399" stroke-width="1.5"/>
+  <circle cx="55" cy="54" r="8" fill="#34d399"/>
+  <text x="75" y="60" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" fill="#ffffff" letter-spacing="1">AUTOMATED PATHOLOGY LAB</text>
+
+  <!-- Title Bottom Bar -->
+  <rect y="420" width="800" height="80" fill="rgba(4, 31, 23, 0.88)"/>
+  <text x="40" y="455" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#ffffff">NABL-Accredited Automated Pathology Lab</text>
+  <text x="40" y="480" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#34d399">CBC, Diabetes HbA1c, Liver, Kidney, Thyroid Panels &bull; Free Home Sample Collection</text>
+</svg>

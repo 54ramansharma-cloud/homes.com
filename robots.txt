@@ -1,0 +1,9 @@
+# robots.txt for https://homesdiagnostic.com
+User-agent: *
+Allow: /
+Disallow: /data/
+Disallow: /api/
+Disallow: /locations/
+
+# Sitemaps
+Sitemap: https://homesdiagnostic.com/sitemap.xml

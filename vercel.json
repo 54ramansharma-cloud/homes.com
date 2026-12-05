@@ -1,0 +1,74 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/booking", "destination": "/index.html" },
+    { "source": "/services", "destination": "/index.html" },
+    { "source": "/packages", "destination": "/index.html" },
+    {
+      "source": "/:state(bihar|jharkhand|uttar-pradesh|delhi|maharashtra|gujarat|madhya-pradesh)/:city/:service",
+      "destination": "/locations/:state/:city/:service.html"
+    },
+    {
+      "source": "/:state(bihar|jharkhand|uttar-pradesh|delhi|maharashtra|gujarat|madhya-pradesh)/:slug",
+      "destination": "/locations/:state/:slug.html"
+    },
+    {
+      "source": "/:state(bihar|jharkhand|uttar-pradesh|delhi|maharashtra|gujarat|madhya-pradesh)",
+      "destination": "/locations/:state.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.clarity.ms https://*.clarity.ms https://www.googletagmanager.com https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' data: https://images.unsplash.com https://*.clarity.ms https://c.bing.com https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://*.clarity.ms https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com; worker-src 'self' blob:; frame-ancestors 'self';"
+        }
+      ]
+    },
+    {
+      "source": "/(.*\\.html)?$",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(css|js|jpg|jpeg|png|webp|avif|svg|ico|woff2)$",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

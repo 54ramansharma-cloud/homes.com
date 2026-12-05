@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://homesdiagnostic.com/sitemap-main.xml</loc>
+    <lastmod>2026-12-02</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://homesdiagnostic.com/sitemap-states.xml</loc>
+    <lastmod>2026-12-02</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://homesdiagnostic.com/sitemap-cities.xml</loc>
+    <lastmod>2026-12-02</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://homesdiagnostic.com/sitemap-services.xml</loc>
+    <lastmod>2026-12-02</lastmod>
+  </sitemap>
+</sitemapindex>

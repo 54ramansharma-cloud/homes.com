@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://homesdiagnostic.com/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://homesdiagnostic.com/hero.jpg</image:loc><image:title>Home Diagnostic &amp; Imaging Center</image:title></image:image>
+    <image:image><image:loc>https://homesdiagnostic.com/mri.jpg</image:loc><image:title>1.5T &amp; 3T Silent MRI Scan</image:title></image:image>
+    <image:image><image:loc>https://homesdiagnostic.com/ct-scan.jpg</image:loc><image:title>128-Slice CT Scan</image:title></image:image>
+    <image:image><image:loc>https://homesdiagnostic.com/ultrasound.jpg</image:loc><image:title>4D Ultrasound &amp; Color Doppler</image:title></image:image>
+    <image:image><image:loc>https://homesdiagnostic.com/xray.jpg</image:loc><image:title>Digital &amp; Home X-Ray</image:title></image:image>
+    <image:image><image:loc>https://homesdiagnostic.com/ecg.jpg</image:loc><image:title>12-Lead ECG at Home</image:title></image:image>
+    <image:image><image:loc>https://homesdiagnostic.com/pathology.jpg</image:loc><image:title>NABL Pathology &amp; Blood Test</image:title></image:image>
+  </url>
+</urlset>

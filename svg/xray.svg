@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="xrayBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051726"/>
+      <stop offset="60%" stop-color="#0b2841"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#xrayBg)"/>
+
+  <!-- Digital X-Ray Machine & Flat Panel Detector -->
+  <g transform="translate(400, 225)">
+    <!-- Overhead Telescopic Tube Arm -->
+    <rect x="-15" y="-170" width="30" height="90" fill="#94a3b8"/>
+    <!-- X-Ray Collimator Tube Head -->
+    <rect x="-55" y="-80" width="110" height="70" rx="10" fill="#f8fafc" stroke="#38bdf8" stroke-width="3"/>
+    <!-- Light Cone Emission -->
+    <polygon points="-30,-10 30,-10 110,130 -110,130" fill="rgba(56, 189, 248, 0.12)" stroke="rgba(56, 189, 248, 0.4)" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+    <!-- Radiographic Table & Digital Flat Panel -->
+    <rect x="-220" y="130" width="440" height="24" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+    <rect x="-140" y="156" width="60" height="80" fill="#cbd5e1"/>
+    <rect x="80" y="156" width="60" height="80" fill="#cbd5e1"/>
+
+    <!-- Chest X-Ray Film Display Simulation in Background -->
+    <rect x="150" y="-140" width="160" height="180" rx="8" fill="#000000" stroke="#38bdf8" stroke-width="2"/>
+    <!-- Ribs / Lungs Silhouette on Screen -->
+    <path d="M200,-100 Q230,-120 260,-100 Q260,-60 250,-40 Q220,-20 190,-40 Z" fill="none" stroke="#e2e8f0" stroke-width="3" opacity="0.6"/>
+    <path d="M190,-80 L250,-70 M190,-60 L245,-50 M195,-40 L240,-30" stroke="#e2e8f0" stroke-width="2" opacity="0.5"/>
+  </g>
+
+  <!-- Tag -->
+  <rect x="35" y="35" width="225" height="38" rx="19" fill="rgba(2, 132, 199, 0.4)" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="55" cy="54" r="8" fill="#38bdf8"/>
+  <text x="75" y="60" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" fill="#ffffff" letter-spacing="1">DIGITAL RADIOGRAPHY</text>
+
+  <!-- Title Bottom Bar -->
+  <rect y="420" width="800" height="80" fill="rgba(5, 23, 38, 0.88)"/>
+  <text x="40" y="455" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#ffffff">High Frequency Digital X-Ray</text>
+  <text x="40" y="480" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#38bdf8">Razor Sharp Chest, Bone, Spine &amp; Bedside Portable Home X-Ray Service</text>
+</svg>

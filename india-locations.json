@@ -1,0 +1,329 @@
+{
+    "brand":  {
+                  "name":  "Home Diagnostic \u0026 Imaging Center",
+                  "shortName":  "Home Diagnostics",
+                  "domain":  "https://homesdiagnostic.com",
+                  "phone":  "+919304497689",
+                  "phoneDisplay":  "+91 93044 97689",
+                  "whatsapp":  "919304497689",
+                  "email":  "contact@homesdiagnostic.com"
+              },
+    "services":  [
+                     {
+                         "slug":  "diagnostic-centre",
+                         "name":  "Diagnostic Centre",
+                         "shortName":  "Diagnostic Centre",
+                         "bookingValue":  "MRI Scan",
+                         "price":  "₹399",
+                         "priceNum":  399,
+                         "mode":  "Partner Center \u0026 Doorstep Care",
+                         "turnaround":  "2 to 4 Hours",
+                         "image":  "/hero.jpg",
+                         "prep":  "Carry a valid doctor\u0027s prescription for radiology scans (MRI, CT, X-Ray, Ultrasound) and a government photo ID.",
+                         "summary":  "NABL \u0026 AERB accredited partner radiology centers and sterile doorstep sample collection with transparent fixed pricing."
+                     },
+                     {
+                         "slug":  "pathology-lab",
+                         "name":  "Pathology Lab",
+                         "shortName":  "Pathology Lab",
+                         "bookingValue":  "Pathology / Blood Test",
+                         "price":  "₹399",
+                         "priceNum":  399,
+                         "mode":  "Lab Visit \u0026 Free Home Collection",
+                         "turnaround":  "2 to 4 Hours",
+                         "image":  "/pathology.jpg",
+                         "prep":  "10–12 hours overnight fasting is required for Fasting Blood Sugar and Lipid Profile (plain water is allowed).",
+                         "summary":  "Automated 6-part hematology \u0026 clinical biochemistry lab testing with sterile vacutainers and cold-chain sample transport."
+                     },
+                     {
+                         "slug":  "blood-test",
+                         "name":  "Blood Test",
+                         "shortName":  "Blood Test",
+                         "bookingValue":  "Pathology / Blood Test",
+                         "price":  "₹399",
+                         "priceNum":  399,
+                         "mode":  "Free Home Sample Collection",
+                         "turnaround":  "2 to 4 Hours",
+                         "image":  "/pathology.jpg",
+                         "prep":  "Fasting tests require 10–12 hours overnight fasting. Drink normal plain water before sample pickup.",
+                         "summary":  "CBC, HbA1c, Thyroid (T3/T4/TSH), Liver (LFT), Kidney (KFT), Lipid Profile, Vitamin D3 \u0026 B12 testing with digital WhatsApp PDF reports."
+                     },
+                     {
+                         "slug":  "mri-scan",
+                         "name":  "MRI Scan",
+                         "shortName":  "MRI Scan (1.5T \u0026 3T)",
+                         "bookingValue":  "MRI Scan",
+                         "price":  "₹2,499",
+                         "priceNum":  2499,
+                         "mode":  "Partner Radiology Center",
+                         "turnaround":  "2 to 4 Hours",
+                         "image":  "/mri.jpg",
+                         "prep":  "Remove all metallic items, watches, jewelry, and belts. Disclose pacemakers or implants. 4–6 hours fasting for MRCP/Abdomen MRI.",
+                         "summary":  "Non-radiation 1.5 Tesla \u0026 3.0 Tesla wide-bore Silent MRI for Brain, Spine, Knee, Joints, Abdomen, MRCP, and MR Angiography.",
+                         "requiresMajorCenter":  true
+                     },
+                     {
+                         "slug":  "ct-scan",
+                         "name":  "CT Scan",
+                         "shortName":  "128-Slice CT Scan",
+                         "bookingValue":  "CT Scan",
+                         "price":  "₹1,999",
+                         "priceNum":  1999,
+                         "mode":  "Partner Radiology Center",
+                         "turnaround":  "2 to 4 Hours",
+                         "image":  "/ct-scan.jpg",
+                         "prep":  "Bring recent Serum Creatinine report for CECT contrast scans and fast for 4–6 hours prior to contrast administration.",
+                         "summary":  "Ultra-fast 128-Slice Low-Dose CT Scanner for HRCT Chest, Brain/Head CT, Abdomen/KUB, and CT Angiography.",
+                         "requiresMajorCenter":  true
+                     },
+                     {
+                         "slug":  "x-ray",
+                         "name":  "X-Ray",
+                         "shortName":  "Digital \u0026 Home X-Ray",
+                         "bookingValue":  "Digital X-Ray",
+                         "price":  "₹499",
+                         "priceNum":  499,
+                         "mode":  "Center \u0026 Bedside Portable Home",
+                         "turnaround":  "1 to 3 Hours",
+                         "image":  "/xray.jpg",
+                         "prep":  "No fasting needed. Remove metallic chains, buttons, or zippers around the scan region. Disclose pregnancy if applicable.",
+                         "summary":  "High-frequency digital radiography for Chest PA, Spine, Knee, and Fractures with bedside portable X-Ray option for elderly/bedridden patients."
+                     },
+                     {
+                         "slug":  "ultrasound",
+                         "name":  "Ultrasound",
+                         "shortName":  "4D Ultrasound \u0026 Doppler",
+                         "bookingValue":  "Ultrasound / Sonography",
+                         "price":  "₹1,199",
+                         "priceNum":  1199,
+                         "mode":  "Partner Imaging Center",
+                         "turnaround":  "Same Day (1 to 3 Hours)",
+                         "image":  "/ultrasound.jpg",
+                         "prep":  "Whole Abdomen USG requires 6–8 hours fasting. Pelvis/KUB USG requires a full bladder (drink 4–5 glasses of water 1 hr before).",
+                         "summary":  "Radiation-free 3D/4D Ultrasound Sonography and Color Doppler performed by senior consultant radiologists and sonologists."
+                     },
+                     {
+                         "slug":  "ecg-test",
+                         "name":  "ECG Test",
+                         "shortName":  "12-Lead ECG at Home",
+                         "bookingValue":  "ECG at Home",
+                         "price":  "₹699",
+                         "priceNum":  699,
+                         "mode":  "Doorstep Home \u0026 Center",
+                         "turnaround":  "30 Minutes",
+                         "image":  "/ecg.jpg",
+                         "prep":  "Wear comfortable loose clothing and rest calmly for 5–10 minutes prior to 12-lead placement. Avoid caffeine just before the test.",
+                         "summary":  "Hospital-grade 12-lead computerized ECG recording at bedside with instant printed strip and doctor-reviewed WhatsApp report."
+                     },
+                     {
+                         "slug":  "health-checkup",
+                         "name":  "Health Checkup",
+                         "shortName":  "Full Body Health Checkup",
+                         "bookingValue":  "Full Body Health Package",
+                         "price":  "₹1,399",
+                         "priceNum":  1399,
+                         "mode":  "Free Home Sample Pickup",
+                         "turnaround":  "Same Day (4 to 6 Hours)",
+                         "image":  "/pathology.jpg",
+                         "prep":  "10–12 hours overnight fasting recommended before morning sample collection. Plain drinking water is permitted.",
+                         "summary":  "Preventive Basic (45+ params), Senior Citizen (70+ params + HbA1c), and Executive Full Body Checkup (85+ params + USG/X-Ray coordination)."
+                     },
+                     {
+                         "slug":  "home-sample-collection",
+                         "name":  "Home Sample Collection",
+                         "shortName":  "Home Sample Collection",
+                         "bookingValue":  "Pathology / Blood Test",
+                         "price":  "₹399",
+                         "priceNum":  399,
+                         "mode":  "100% Doorstep Home Visit",
+                         "turnaround":  "2 to 4 Hours",
+                         "image":  "/ecg.jpg",
+                         "prep":  "Keep previous prescriptions ready if any. Morning slots (6:30 AM – 11:00 AM) are ideal for fasting blood tests.",
+                         "summary":  "Trained phlebotomists \u0026 radiographers visit your doorstep for sterile blood sample pickup, 12-lead ECG, and portable X-Ray."
+                     }
+                 ],
+    "states":  [
+                   {
+                       "slug":  "bihar",
+                       "name":  "Bihar",
+                       "type":  "State",
+                       "region":  "East India",
+                       "cities":  [
+                                      {
+                                          "slug":  "patna",
+                                          "name":  "Patna",
+                                          "district":  "Patna",
+                                          "tier":  "full",
+                                          "areas":  "Kankarbagh, Boring Road, Bailey Road, Rajendra Nagar, Danapur"
+                                      },
+                                      {
+                                          "slug":  "gaya",
+                                          "name":  "Gaya",
+                                          "district":  "Gaya",
+                                          "tier":  "full",
+                                          "areas":  "Civil Lines, AP Colony, Swarajpuri Road"
+                                      },
+                                      {
+                                          "slug":  "muzaffarpur",
+                                          "name":  "Muzaffarpur",
+                                          "district":  "Muzaffarpur",
+                                          "tier":  "full",
+                                          "areas":  "Mithanpura, Motijheel, Bela, Kalambagh"
+                                      },
+                                      {
+                                          "slug":  "bhagalpur",
+                                          "name":  "Bhagalpur",
+                                          "district":  "Bhagalpur",
+                                          "tier":  "full",
+                                          "areas":  "Tilkamanjhi, Adampur, Zero Mile"
+                                      }
+                                  ]
+                   },
+                   {
+                       "slug":  "jharkhand",
+                       "name":  "Jharkhand",
+                       "type":  "State",
+                       "region":  "East India",
+                       "cities":  [
+                                      {
+                                          "slug":  "ranchi",
+                                          "name":  "Ranchi",
+                                          "district":  "Ranchi",
+                                          "tier":  "full",
+                                          "areas":  "Lalpur, Bariatu, Harmu, Doranda, Kanke Road"
+                                      },
+                                      {
+                                          "slug":  "dhanbad",
+                                          "name":  "Dhanbad",
+                                          "district":  "Dhanbad",
+                                          "tier":  "full",
+                                          "areas":  "Bank More, Saraidhela, Hirapur, Bartand, Jharia"
+                                      },
+                                      {
+                                          "slug":  "jamshedpur",
+                                          "name":  "Jamshedpur",
+                                          "district":  "East Singhbhum",
+                                          "tier":  "full",
+                                          "areas":  "Bistupur, Sakchi, Kadma, Mango"
+                                      }
+                                  ]
+                   },
+                   {
+                       "slug":  "uttar-pradesh",
+                       "name":  "Uttar Pradesh",
+                       "type":  "State",
+                       "region":  "North India",
+                       "cities":  [
+                                      {
+                                          "slug":  "noida",
+                                          "name":  "Noida",
+                                          "district":  "Gautam Buddha Nagar",
+                                          "tier":  "full",
+                                          "areas":  "Sector 18, Sector 62, Sector 50, Greater Noida West"
+                                      },
+                                      {
+                                          "slug":  "lucknow",
+                                          "name":  "Lucknow",
+                                          "district":  "Lucknow",
+                                          "tier":  "full",
+                                          "areas":  "Gomti Nagar, Hazratganj, Aliganj, Indira Nagar, Chowk"
+                                      },
+                                      {
+                                          "slug":  "varanasi",
+                                          "name":  "Varanasi",
+                                          "district":  "Varanasi",
+                                          "tier":  "full",
+                                          "areas":  "Sigra, Lanka, Bhelupur, Mahmoorganj"
+                                      },
+                                      {
+                                          "slug":  "kanpur",
+                                          "name":  "Kanpur",
+                                          "district":  "Kanpur Nagar",
+                                          "tier":  "full",
+                                          "areas":  "Swaroop Nagar, Kakadeo, Civil Lines, Govind Nagar"
+                                      }
+                                  ]
+                   },
+                   {
+                       "slug":  "delhi",
+                       "name":  "Delhi",
+                       "type":  "Union Territory",
+                       "region":  "NCR / North India",
+                       "cities":  [
+                                      {
+                                          "slug":  "new-delhi",
+                                          "name":  "New Delhi",
+                                          "district":  "New Delhi",
+                                          "tier":  "full",
+                                          "areas":  "Connaught Place, AIIMS / South Ex, Dwarka, Rohini, Karol Bagh, Laxmi Nagar"
+                                      }
+                                  ]
+                   },
+                   {
+                       "slug":  "maharashtra",
+                       "name":  "Maharashtra",
+                       "type":  "State",
+                       "region":  "West India",
+                       "cities":  [
+                                      {
+                                          "slug":  "mumbai",
+                                          "name":  "Mumbai",
+                                          "district":  "Mumbai",
+                                          "tier":  "full",
+                                          "areas":  "Andheri, Dadar, Bandra, Borivali, Powai, Thane"
+                                      }
+                                  ]
+                   },
+                   {
+                       "slug":  "gujarat",
+                       "name":  "Gujarat",
+                       "type":  "State",
+                       "region":  "West India",
+                       "cities":  [
+                                      {
+                                          "slug":  "ahmedabad",
+                                          "name":  "Ahmedabad",
+                                          "district":  "Ahmedabad",
+                                          "tier":  "full",
+                                          "areas":  "Navrangpura, Satellite, SG Highway, Maninagar, Bopal"
+                                      },
+                                      {
+                                          "slug":  "surat",
+                                          "name":  "Surat",
+                                          "district":  "Surat",
+                                          "tier":  "full",
+                                          "areas":  "Adajan, Vesu, Athwa, Ring Road"
+                                      },
+                                      {
+                                          "slug":  "vadodara",
+                                          "name":  "Vadodara",
+                                          "district":  "Vadodara",
+                                          "tier":  "full",
+                                          "areas":  "Alkapuri, Gotri, Karelibaug, Manjalpur"
+                                      }
+                                  ]
+                   },
+                   {
+                       "slug":  "madhya-pradesh",
+                       "name":  "Madhya Pradesh",
+                       "type":  "State",
+                       "region":  "Central India",
+                       "cities":  [
+                                      {
+                                          "slug":  "bhopal",
+                                          "name":  "Bhopal",
+                                          "district":  "Bhopal",
+                                          "tier":  "full",
+                                          "areas":  "MP Nagar, Arera Colony, Kolar Road, Shahpura"
+                                      },
+                                      {
+                                          "slug":  "indore",
+                                          "name":  "Indore",
+                                          "district":  "Indore",
+                                          "tier":  "full",
+                                          "areas":  "Vijay Nagar, Palasia, Geeta Bhawan, Bhawarkua"
+                                      }
+                                  ]
+                   }
+               ]
+}
