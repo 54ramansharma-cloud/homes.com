@@ -345,7 +345,7 @@ foreach ($st in $states) {
     {
       "@type": "Question",
       "name": "How can I book a diagnostic test or home sample collection in ${stName}?",
-      "acceptedAnswer": { "@type": "Answer", "text": "You can book online via Home Diagnostic & Imaging Center or call/WhatsApp +91 93044 97689 for 5-minute slot confirmation in $stName." }
+      "acceptedAnswer": { "@type": "Answer", "text": "You can book online via Home Diagnostic & Imaging Center or call/WhatsApp +91 12345 67890 for 5-minute slot confirmation in $stName." }
     },
     {
       "@type": "Question",
